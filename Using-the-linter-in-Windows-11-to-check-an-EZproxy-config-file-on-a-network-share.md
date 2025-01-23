@@ -14,4 +14,4 @@ I now type `ezpro` and press tab. The rest of the executable's file name should 
 
 My config file is on a network drive. In an explorer window, I navigate to the EZproxy config file, right click, and select 'Copy as path'. 
 
-Then, I return to the command prompt. I type `ezpro`, press tab, hit the spacebar, then right click. The file path to the config file gets pasted as an argument to 'ezproxy-config-lint.exe'. I press enter, and the tool lints the config file. To stop processing, I can hold down the Ctrl button, and then press c (CTRL+c).
+Then, I return to the command prompt. I type `ezpro`, press tab, hit the spacebar, then right click. The file path to the config file gets pasted as an argument to 'ezproxy-config-lint.exe'. I press enter, and the tool lints the config file. To stop processing, I can hold down the Ctrl button, and then press c. This is the same shortcut usually used for copying text, `CTRL+c`.
