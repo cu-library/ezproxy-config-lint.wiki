@@ -1,4 +1,4 @@
-Here's a step-by-step example of using `ezproxy-config-lint` to lint an EZproxy config file on a network share:
+Here's a step-by-step example of using `ezproxy-config-lint` to lint an EZproxy config file on a network share, on a computer running Windows 11:
 
 I'm running Windows 11 on my work computer. I visit https://github.com/cu-library/ezproxy-config-lint/releases, and download the file '[ezproxy-config-lint_Windows_x86_64.zip](https://github.com/cu-library/ezproxy-config-lint/releases/latest/download/ezproxy-config-lint_Windows_x86_64.zip)'. That gets downloaded to my Downloads folder.
 
